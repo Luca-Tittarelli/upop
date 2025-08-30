@@ -1,0 +1,12 @@
+{
+  "name": "upop",
+  "version": "1.0.2",
+  "description": "Pequeña librería de modales y toasters modernos en vanilla JS",
+  "main": "dist/upop.js",
+  "types": "dist/upop.d.ts",
+  "files": ["dist"],
+  "style": "src/upop.css",
+  "keywords": ["alert", "toast", "modal", "notification", "vanilla-js"],
+  "author": "Luca",
+  "license": "MIT"
+}

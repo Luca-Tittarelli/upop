@@ -1,12 +1,29 @@
 {
   "name": "upop",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Pequeña librería de modales y toasters modernos en vanilla JS",
   "main": "dist/upop.js",
   "types": "dist/upop.d.ts",
-  "files": ["dist"],
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c"
+  },
+
   "style": "src/upop.css",
-  "keywords": ["alert", "toast", "modal", "notification", "vanilla-js"],
+  "keywords": [
+    "alert",
+    "toast",
+    "modal",
+    "notification",
+    "vanilla-js"
+  ],
   "author": "Luca",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^12.3.0",
+    "rollup": "^4.57.1"
+  }
 }
